@@ -785,7 +785,7 @@ function deconz_rules_power_door() {
   deconz_rule "${room} ${device} Running" "[
     $(deconz_condition_sensor ${power} power gt 2)
   ]" "[
-    $(deconz_action_sensor_state ${door} '{"open": true}')
+    $(deconz_action_sensor_state ${door} '{"open": false}')
   ]"
 }
 
